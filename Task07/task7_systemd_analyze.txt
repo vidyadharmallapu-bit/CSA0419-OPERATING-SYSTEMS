@@ -1,0 +1,2 @@
+Startup finished in 901ms (userspace) 
+graphical.target reached after 898ms in userspace.

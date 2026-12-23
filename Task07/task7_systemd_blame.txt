@@ -1,0 +1,20 @@
+509ms dev-sdd.device
+263ms user@0.service
+244ms user@1000.service
+184ms systemd-udev-trigger.service
+120ms systemd-udevd.service
+111ms systemd-journal-flush.service
+102ms networking.service
+ 85ms systemd-logind.service
+ 80ms dev-hugepages.mount
+ 79ms dev-mqueue.mount
+ 77ms run-rpc_pipefs.mount
+ 74ms systemd-journald.service
+ 48ms sys-kernel-debug.mount
+ 48ms systemd-user-sessions.service
+ 43ms sys-kernel-tracing.mount
+ 42ms dbus.service
+ 40ms ifupdown-pre.service
+ 40ms kmod-static-nodes.service
+ 38ms sys-kernel-config.mount
+ 36ms user-runtime-dir@0.service
